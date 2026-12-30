@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "chapters": [
+    {
+      "path": "01-product-overview.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "02-business-domain.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "03-functional-specs.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "04-user-roles.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "05-business-workflows.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "06-system-architecture.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "07-data-model.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "08-api-integration.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "09-ui-ux.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "10-user-guide.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "11-security.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "12-deployment.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "13-operations.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "14-testing.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "15-decisions.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "16-roadmap.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "17-changelog.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    },
+    {
+      "path": "18-discovery.md",
+      "status": "PENDING",
+      "note": "Chưa khảo sát"
+    }
+  ]
+}

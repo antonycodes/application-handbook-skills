@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "baseline": null,
+  "claims": [
+    {
+      "id": "C-0001",
+      "title": "Hàm can_approve chỉ trả true khi role là manager và state là pending.",
+      "view": "AS_IS",
+      "status": "VERIFIED",
+      "doc": "04-user-roles.md",
+      "evidence": [
+        "E-0001"
+      ],
+      "related": [
+        "C-0002"
+      ],
+      "note": "Quan sát code tĩnh trong fixture, không xác nhận server-side endpoint."
+    },
+    {
+      "id": "C-0002",
+      "title": "Hàm approve trả approved nếu guard đạt, nếu không phát sinh PermissionError.",
+      "view": "AS_IS",
+      "status": "VERIFIED",
+      "doc": "03-functional-specs.md",
+      "evidence": [
+        "E-0002"
+      ],
+      "related": [
+        "C-0001"
+      ],
+      "note": "Hành vi code, không xác nhận lưu DB."
+    },
+    {
+      "id": "C-0003",
+      "title": "Chưa biết mục tiêu kinh doanh hoặc KPI của phê duyệt đơn.",
+      "view": "AS_IS",
+      "status": "UNKNOWN",
+      "doc": "01-product-overview.md",
+      "evidence": [],
+      "related": [
+        "C-0002"
+      ],
+      "note": "Hỏi Product Owner về vấn đề, chỉ số, mục tiêu và đối tượng chịu ảnh hưởng."
+    },
+    {
+      "id": "C-0004",
+      "title": "Chưa biết thao tác approve có được gọi qua endpoint hoặc lưu trạng thái vào DB không.",
+      "view": "AS_IS",
+      "status": "UNKNOWN",
+      "doc": "08-api-integration.md",
+      "evidence": [],
+      "related": [
+        "C-0002"
+      ],
+      "note": "Fixture không chứa routing hoặc database; cần repo đầy đủ để xác minh."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-0001",
+      "kind": "CODE",
+      "source": "order.py",
+      "locator": "L1-L2",
+      "revision": null,
+      "excerpt": "can_approve returns true only for manager with pending state."
+    },
+    {
+      "id": "E-0002",
+      "kind": "CODE",
+      "source": "order.py",
+      "locator": "L4-L7",
+      "revision": null,
+      "excerpt": "approve raises PermissionError if check fails; otherwise returns approved."
+    }
+  ]
+}

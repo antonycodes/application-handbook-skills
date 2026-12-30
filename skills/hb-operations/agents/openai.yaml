@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operations and Security"
+  short_description: "Document security, deployment, runbooks and tests"
+  default_prompt: "Use $hb-operations to document deployment, security controls, configuration, runbooks and testing coverage for an application handbook."

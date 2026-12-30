@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Architect"
+  short_description: "Map system architecture and architecture decisions"
+  default_prompt: "Use $hb-architecture to document application architecture, system boundaries, dependencies and architecture decisions with code evidence."

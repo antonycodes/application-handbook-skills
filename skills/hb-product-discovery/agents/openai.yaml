@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Discovery"
+  short_description: "Elicit business purpose and resolve knowledge gaps"
+  default_prompt: "Use $hb-product-discovery to elicit business purpose, stakeholder needs and gaps for an application handbook or proposed change using ask why."

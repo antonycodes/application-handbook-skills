@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX and User Guide"
+  short_description: "Map screens and write role-based user guides"
+  default_prompt: "Use $hb-ux-guide to document application screens, navigation and practical role-based user guides for existing applications."

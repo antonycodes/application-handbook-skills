@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Analyst"
+  short_description: "Document business rules, roles and workflows"
+  default_prompt: "Use $hb-business to document business domain, functional specifications, user roles, authorization and workflows for an existing application handbook."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data and API Analyst"
+  short_description: "Document schemas, endpoints and integrations"
+  default_prompt: "Use $hb-data-api to document database schema, data lifecycle, api contracts, webhooks and external integrations from an application codebase."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codebase Discovery"
+  short_description: "Reverse engineer current application behavior"
+  default_prompt: "Use $hb-codebase to survey an existing application repository for handbook evidence, modules and implemented behavior."

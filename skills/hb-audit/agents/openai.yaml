@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Auditor"
+  short_description: "Audit evidence, consistency and handbook coverage"
+  default_prompt: "Use $hb-audit to audit application handbook facts, evidence references, completeness, consistency and traceability."

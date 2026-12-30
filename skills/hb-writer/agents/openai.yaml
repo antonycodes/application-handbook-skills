@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Writer"
+  short_description: "Assemble evidence-backed Markdown chapters"
+  default_prompt: "Use $hb-writer to assemble evidence-led application handbook chapters and index in markdown from specialist findings."

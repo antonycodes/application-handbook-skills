@@ -1,0 +1,4 @@
+interface:
+  display_name: "Application Handbook"
+  short_description: "Build and maintain an evidence-based handbook"
+  default_prompt: "Use $hb-handbook to build, resume, audit, or refresh an application handbook from an existing repository and stakeholder knowledge."

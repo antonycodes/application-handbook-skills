@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Manager"
+  short_description: "Refresh handbook from source changes and drift"
+  default_prompt: "Use $hb-change to assess source and handbook drift, map git changes to impacted claims, and update existing application handbook incrementally."
